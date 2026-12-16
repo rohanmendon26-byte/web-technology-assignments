@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Rohan Mendon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav"><div class="nav-in">
+    <a class="logo" href="index.html"><span>RM</span>Rohan Mendon</a>
+    <nav id="links">
+      <a href="index.html"><i class="fa-solid fa-house"></i>Home</a>
+      <a href="resume.html"><i class="fa-solid fa-file-lines"></i>Resume</a>
+      <a href="biodata.html"><i class="fa-solid fa-id-card"></i>Bio-data</a>
+      <a href="projects.html"><i class="fa-solid fa-code"></i>Projects</a>
+    </nav>
+    <button id="themeBtn" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+  </div></header>
+
+  <main class="container">
+    <h1 class="page-title"><i class="fa-solid fa-code"></i>Projects</h1>
+
+    <div class="projects">
+      <article class="card project reveal">
+        <div class="pico"><i class="fa-solid fa-mug-hot"></i></div>
+        <h3>GetMeAChai</h3>
+        <p class="muted">Creator crowdfunding platform with memberships, exclusive posts and Razorpay payments. 30+ API routes, 8 data models.</p>
+        <div><span class="chip">Next.js</span><span class="chip">MongoDB</span><span class="chip">Razorpay</span></div>
+        <div class="links"><a href="https://get-me-a-chai-ecru.vercel.app/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a></div>
+      </article>
+
+      <article class="card project reveal">
+        <div class="pico"><i class="fa-solid fa-hand-holding-heart"></i></div>
+        <h3>AgroNex Sahayak</h3>
+        <p class="muted">Platform connecting senior citizens with verified volunteers, with emergency escalation and English/Kannada voice requests.</p>
+        <div><span class="chip">Next.js</span><span class="chip">Express</span><span class="chip">JWT</span></div>
+        <div class="links"><a href="https://agronex-sahayak.vercel.app/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a></div>
+      </article>
+
+      <article class="card project reveal">
+        <div class="pico"><i class="fa-solid fa-car-burst"></i></div>
+        <h3>Accident Detector</h3>
+        <p class="muted">Android app that detects crashes from sensor data and sends SMS/WhatsApp alerts with live GPS location.</p>
+        <div><span class="chip">Kotlin</span><span class="chip">Android</span><span class="chip">Material 3</span></div>
+        <div class="links"><a href="https://github.com/rohanmendon26-byte/Accident-Detector-App" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a></div>
+      </article>
+    </div>
+  </main>
+
+  <footer>© <span id="year"></span> Rohan Mendon</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
